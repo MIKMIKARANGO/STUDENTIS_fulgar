@@ -1,0 +1,6 @@
+DESCRIBE students;
+
+TRUNCATE TABLE students;
+ADD COLUMN name VARCHAR(255),
+ADD COLUMN course VARCHAR(255),
+ADD COLUMN year_level INT;
